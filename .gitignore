@@ -7,3 +7,4 @@ CMakeLists.txt
 .github/copilot-instructions.md
 .vscode/launch.json
 .vscode/tasks.json
+src/main.cpp
