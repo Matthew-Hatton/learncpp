@@ -1,0 +1,9 @@
+build/
+*.exe
+*.o
+.vscode/settings.json
+README.md
+CMakeLists.txt
+.github/copilot-instructions.md
+.vscode/launch.json
+.vscode/tasks.json
